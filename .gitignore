@@ -1,0 +1,37 @@
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- VSCode ---
+.vscode/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+
+# --- Build artifacts ---
+build/
+dist/
+*.egg-info/
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- Data (optional) ---
+# comment these out if you want to track data
+data/
+*.npz
+*.npy
+*.pt
+*.pth
+
